@@ -1,6 +1,6 @@
 # Keep the Shovel
 
-A mod for [Triforge](https://github.com/Lejiww/Triforge). In the original game, the flute takes the shovel's place. With this
+A mod for [Triforge](https://github.com/marklapointe/Triforge). In the original game, the flute takes the shovel's place. With this
 mod you keep both: once you have the flute, the shovel is an item of its own.
 
 It also brings two things from the Game Boy Advance version: digging up and down, and finding rupees and hearts now and then.
@@ -9,7 +9,7 @@ It also brings two things from the Game Boy Advance version: digging up and down
 
 ## Install
 
-Download [`KeepTheShovel-1.1.1.tfmod`](https://github.com/Ficus117/Triforge-KeepTheShovel/raw/main/download/KeepTheShovel-1.1.1.tfmod) and add it in the Triforge launcher and tick it in your profile. It needs Triforge 1.0.0 or later.
+Download [`KeepTheShovel-1.1.1.tfmod`](https://github.com/marklapointe/Triforge-KeepTheShovel/raw/main/download/KeepTheShovel-1.1.1.tfmod) and add it in the Triforge launcher and tick it in your profile. It needs Triforge 1.0.0 or later.
 
 ## Use
 
